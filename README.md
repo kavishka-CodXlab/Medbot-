@@ -55,7 +55,7 @@ Before you can start using the Llama2 Medical Bot, make sure you have the follow
 
 ## Getting Started
 
-To get started with the Llama2 Medical Bot, you need to:
+To get started with the  Medical Bot, you need to:
 
 1. Set up your environment and install the required packages as described in the Installation section.
 
@@ -81,7 +81,7 @@ The Llama2 Medical Bot can be used for answering medical-related queries. To use
 
 ## Contributing
 
-Contributions to the Llama2 Medical Bot are welcome! If you'd like to contribute to the project, please follow these steps:
+Contributions to the Medical Bot are welcome! If you'd like to contribute to the project, please follow these steps:
 
 1. Fork the repository to your own GitHub account.
 
@@ -99,6 +99,6 @@ This project is licensed under the MIT License.
 
 ---
 
-For more information on how to use, configure, and extend the Llama2 Medical Bot, please refer to the Langchain documentation or contact the project maintainers.
+For more information on how to use, configure, and extend the  Medical Bot, please refer to the Langchain documentation or contact the project maintainers.
 
-Happy coding with Llama2 Medical Bot! 🚀
+Happy coding with  Medical Bot! 🚀
