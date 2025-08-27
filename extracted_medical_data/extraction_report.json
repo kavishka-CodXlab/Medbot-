@@ -1,0 +1,18 @@
+{
+  "extraction_timestamp": 1756293360.479331,
+  "pdf_path": "data/71763-gale-encyclopedia-of-medicine.-vol.-1.-2nd-ed.pdf",
+  "total_pages": 638,
+  "raw_text_length": 2610298,
+  "cleaned_text_length": 2553759,
+  "total_entries_found": 0,
+  "entries_by_confidence": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "sections_coverage": {},
+  "processing_stats": {
+    "max_workers": 4,
+    "batch_size": 10
+  }
+}

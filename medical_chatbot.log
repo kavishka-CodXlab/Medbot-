@@ -1,0 +1,12 @@
+2025-08-27 16:36:40,653 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-27 16:36:40,653 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-27 16:36:47,327 - __main__ - ERROR - Trained model not found: trained_rag_models/enhanced_medical_rag_model.pkl
+2025-08-27 16:41:03,611 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-27 16:41:03,612 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-27 16:41:10,459 - __main__ - ERROR - No valid trained model found
+2025-08-27 16:46:44,938 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-27 16:46:44,938 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-27 16:46:50,852 - __main__ - ERROR - No valid trained model found
+2025-08-27 17:01:02,372 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-27 17:01:02,373 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-27 17:01:09,160 - __main__ - ERROR - No valid trained model found

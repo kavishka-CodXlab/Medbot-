@@ -1,0 +1,19 @@
+2025-08-27 16:45:52,591 - __main__ - INFO - Starting extraction from data/71763-gale-encyclopedia-of-medicine.-vol.-1.-2nd-ed.pdf
+2025-08-27 16:45:52,600 - __main__ - INFO - Processing 637 pages...
+2025-08-27 16:45:52,641 - __main__ - INFO - Processed 0/637 pages
+2025-08-27 16:45:53,256 - __main__ - INFO - Processed 50/637 pages
+2025-08-27 16:45:53,763 - __main__ - INFO - Processed 100/637 pages
+2025-08-27 16:45:54,266 - __main__ - INFO - Processed 150/637 pages
+2025-08-27 16:45:54,741 - __main__ - INFO - Processed 200/637 pages
+2025-08-27 16:45:55,212 - __main__ - INFO - Processed 250/637 pages
+2025-08-27 16:45:55,692 - __main__ - INFO - Processed 300/637 pages
+2025-08-27 16:45:56,179 - __main__ - INFO - Processed 350/637 pages
+2025-08-27 16:45:56,674 - __main__ - INFO - Processed 400/637 pages
+2025-08-27 16:45:57,167 - __main__ - INFO - Processed 450/637 pages
+2025-08-27 16:45:57,650 - __main__ - INFO - Processed 500/637 pages
+2025-08-27 16:45:58,508 - __main__ - INFO - Processed 550/637 pages
+2025-08-27 16:45:59,014 - __main__ - INFO - Processed 600/637 pages
+2025-08-27 16:45:59,684 - __main__ - INFO - PDF text extraction completed
+2025-08-27 16:46:00,478 - __main__ - WARNING - Failed to parse entry on page 0: Entry must have at least one meaningful section
+2025-08-27 16:46:00,479 - __main__ - INFO - Filtered 0 entries to 0 valid entries
+2025-08-27 16:46:00,483 - __main__ - INFO - Saved 3 files to extracted_medical_data

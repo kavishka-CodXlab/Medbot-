@@ -1,0 +1,10 @@
+2025-08-27 16:46:14,041 - __main__ - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-27 16:46:14,042 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-27 16:46:19,228 - __main__ - INFO - Model loaded successfully on cpu
+2025-08-27 16:46:19,228 - __main__ - INFO - 🚀 Starting Enhanced RAG Medical Training Pipeline
+2025-08-27 16:46:19,228 - __main__ - INFO - Loading training data from extracted_medical_data/medical_training_dataset.json
+2025-08-27 16:46:19,228 - __main__ - INFO - Loaded 0 Q&A pairs
+2025-08-27 16:46:19,228 - __main__ - INFO - Creating optimized text chunks...
+2025-08-27 16:46:19,229 - __main__ - INFO - Created 0 quality-filtered chunks
+2025-08-27 16:46:19,229 - __main__ - INFO - Training vector database...
+2025-08-27 16:46:19,229 - __main__ - ERROR - No chunks available for training
